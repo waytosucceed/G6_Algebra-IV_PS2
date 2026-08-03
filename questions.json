@@ -1,0 +1,197 @@
+{
+  "heading": "G6_Factorising Binomials",
+  "topics": [
+    {
+      "heading": "Factorising Binomials",
+      "questions": [
+        {
+    "questionNo": 1,
+    "question": ["Complete the factorisation by writing the missing value: <br>18c + 9 = ______ (2c + 1)"],
+    "input": [ ""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["Complete the factorisation by writing the missing value:<br>10a + 15b = ______ (2a + 3b)"],
+    "input": [ ""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["Complete the factorisation by writing the missing values inside the bracket:<br>16x + 8 = 8(______ + ______)"],
+    "input": [ "",""],
+    "answer": ["2x", "1"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["Complete the factorisation by writing the missing values inside the bracket:<br>5p + 10q = 5(______ + ______)"],
+    "input": [ "",""],
+    "answer": ["p","2q"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["Complete the factorisation by writing the missing values inside the bracket:<br>6ab + 3b = 3b(______ + ______)"],
+    "input": [ "",""],
+    "answer": ["2a", "1"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["Ayaan writes the expression 10n + 15 as 5(2n + 3).<br>He says, “So, 5 is a factor of 10n + 15.”<br>Is Ayaan correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Zara writes 8b + 12 as 4(2b + 3).<br>She says, “So, 4 is its only factor.”<br>Is Zara correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Rehan writes 21p + 14 as 7(3p + 2).<br>He says, “So, both 7 and (3p + 2) are factors.”<br>Is Rehan correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Mia writes 6a + 10 as 3(2a + 5).<br>She says, “So, 3 is a factor of 6a + 10.”<br>Is Mia correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Yusuf writes 12t + 6 as 6(2t + 1).<br>He says, “So, both 6 and (2t + 1) are its factors.”<br>Is Yusuf correct?"],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Aarav writes 18y + 24 as 6(3y + 4).<br>He says, “So, 6 is a factor of 18y + 24.”<br>Is Aarav correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Meera writes 21m + 14 as 7(3m + 2).<br>She says, “So, 7 is a factor of 21m + 14.”<br>Is Meera correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Rohan writes 16a + 20 as 8(2a + 5).<br>He says, “So, 8 is a factor of 16a + 20.”<br>Is Rohan correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Kiara writes 15p + 10 as 5(3p + 2).<br>She says, “So, both 5 and (3p + 2) are factors.”<br>Is Kiara correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Zoya writes 12r + 16 as 6(2r + 3).<br>She says, “So, 6 is a factor of 12r + 16.”<br>Is Zoya correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Sam writes 8q + 12 as 4(2q + 3).<br>He says, “So, 4 is a factor of 8q + 12.”<br>Is Sam correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Anaya writes 14b + 28 as 7(2b + 4).<br>She says, “So, 7 is a factor of 14b + 28.”<br>Is Anaya correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Leo writes 18n + 27 as 9(2n + 3).<br>He says, “So, 9 is a factor of 18n + 27.”<br>Is Leo correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Sofia writes 25k + 15 as 10(2k + 1).<br>She says, “So, 10 is a factor of 25k + 15.”<br>Is Sofia correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Aarush writes 24t + 8 as 8(3t + 1).<br>He says, “So, both 8 and (3t + 1) are factors.”<br>Is Aarush correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
